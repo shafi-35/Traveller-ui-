@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:tripmate/Pages/home.dart';
+import 'package:tripmate/Pages/login.dart';
 import 'package:tripmate/Pages/top_places.dart';
 
 void main() {
@@ -18,7 +19,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: TopPlaces()
+      home: Login()
     );
   }
 }
