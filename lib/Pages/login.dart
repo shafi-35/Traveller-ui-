@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tripmate/Pages/signup.dart';
 
 class Login extends StatefulWidget {
   const Login({super.key});
@@ -165,13 +166,20 @@ class _LoginState extends State<Login> {
                 ),
               ),
             ),
-            Center(
-              child: Text(
-                "Signup",
-                style: TextStyle(
-                  color: Color(0XFFFEA720),
-                  fontSize: 18,
-                  fontWeight: FontWeight.bold,
+            GestureDetector(
+              onTap: (){
+                Navigator.push(context, MaterialPageRoute(
+                  builder: (context) => SignUp(),
+                ),);
+              },
+              child: Center(
+                child: Text(
+                  "Signup",
+                  style: TextStyle(
+                    color: Color(0XFFFEA720),
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                  ),
                 ),
               ),
             ),
